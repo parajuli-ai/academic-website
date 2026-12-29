@@ -237,9 +237,9 @@
         
 <div class="pub">
   <p class="pub-title">Neither Blinding Nor a Jury, Neither Capability Nor Strategy: What Brings a Verifier to Reliability</p>
-  <p class="pub-meta">J. Kozman, A. Waddepalli, T. Parajuli · <a href="https://tai-eval.github.io/papers/" target="_blank" rel="noopener">NeurIPS 2026 Workshop on Trust-AI-Eval (TAE)</a> · Accepted; extended version under review at ICLR 2027</p>
+  <p class="pub-meta">J. Kozman*, T. Parajuli*, A. Waddepalli* (*equal contribution) · <a href="https://tai-eval.github.io/papers/" target="_blank" rel="noopener">NeurIPS 2026 workshops: Trust-AI-Eval (TAE) and Who Verifies the Agents? (posters)</a> · Accepted; extended version under review at ICLR 2027</p>
   
-  <p>Across 64,800 controlled verifications, a model approves its own wrong answers 11.9 percentage points more often than other models do, and telling it who wrote the answer changes almost nothing. Only execution grounding restores reliability: a grounded judge catches 93.3% of errors against 76.7% for the best ungrounded jury.</p>
+  <p>Across 64,800 controlled verifications, with the error and the judge held fixed, a model approves its own wrong answers 11.1 percentage points more often than other judges do, and telling it who wrote the answer moves false approval by under 1 point on average. Judges reach 86.0% balanced accuracy on code, the only domain where they see execution results, against 59.2 to 69.0% on science and maths, where they judge unaided; this is a comparison across domains, not a controlled test of grounding.</p>
   <p class="text-muted">My contribution: mathematics domain; prompt-parity test that keeps verifier strategy a clean independent variable.</p>
   <p class="pub-links"><a href="https://openreview.net/pdf?id=ddBZYvcs5e" target="_blank" rel="noopener">PDF</a> · <a href="https://openreview.net/forum?id=ddBZYvcs5e" target="_blank" rel="noopener">OpenReview</a> · <a href="https://tai-eval.github.io/papers/" target="_blank" rel="noopener">Workshop listing, #452</a></p>
   
@@ -247,10 +247,10 @@
 
 <div class="pub">
   <p class="pub-title">Which Verifier Catches What? Mapping Error Severity to Verifier Strategy in Multi-Agent LLM Pipelines</p>
-  <p class="pub-meta">T. Parajuli, J. Kozman, A. Waddepalli · <a href="https://sister.synthica.org/" target="_blank" rel="noopener">SISTER 2026, selected as a top AI/ML project</a> · Manuscript</p>
+  <p class="pub-meta">T. Parajuli*, J. Kozman*, A. Waddepalli* (*equal contribution) · <a href="https://sister.synthica.org/" target="_blank" rel="noopener">SISTER 2026, selected as a top AI/ML project</a> · Manuscript</p>
   
-  <p>Controlled fault injection into a plan/solve/verify pipeline. Removing the verifier raises execution-stage error propagation to 27.3%; chain-of-thought and rubric verifiers repair 95 to 98% of the faults they catch, against 78.5% for direct prompting.</p>
-  <p class="text-muted">My contribution: First author. Design, experiments, analysis.</p>
+  <p>Controlled fault injection into a plan/solve/verify pipeline. Removing the verifier raises execution-stage error propagation on Claude to 27.3%; on Qwen, chain-of-thought and rubric verifiers repair 95 to 98% of the faults they catch, against 78.5% for direct prompting.</p>
+  <p class="text-muted">My contribution: First author (equal contribution). Design, experiments, analysis.</p>
   <p class="pub-links"><a href="https://github.com/parajulitilak/multiagent-error-propagation" target="_blank" rel="noopener">Code and traces</a></p>
   
 </div>
