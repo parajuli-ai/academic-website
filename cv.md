@@ -47,7 +47,7 @@ Details on the [Work]({{ '/work/' | relative_url }}) page.
 
 ## Education
 
-**B.Sc. in Computer Science and Information Technology**, 78/100, First Division with Distinction
+**B.Sc. in Computer Science and Information Technology**, 78.62%, First Division
 Bhaktapur Multiple Campus, Tribhuvan University · Dec 2019 to Oct 2024
 
 ## Honors and Certifications
