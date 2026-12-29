@@ -1,0 +1,30 @@
+- id: verifier-reliability
+  title: "Neither Blinding Nor a Jury, Neither Capability Nor Strategy: What Brings a Verifier to Reliability"
+  authors: "J. Kozman*, T. Parajuli*, A. Waddepalli* (*equal contribution)"
+  venue: "NeurIPS 2026 workshops: Trust-AI-Eval (TAE) and Who Verifies the Agents? (posters)"
+  venue_url: "https://tai-eval.github.io/papers/"
+  status: "Accepted"
+  note: "extended version under review at ICLR 2027"
+  year: 2026
+  summary: "Across 64,800 controlled verifications, with the error and the judge held fixed, a model approves its own wrong answers 11.1 percentage points more often than other judges do, and telling it who wrote the answer moves false approval by under 1 point on average. Judges reach 86.0% balanced accuracy on code, the only domain where they see execution results, against 59.2 to 69.0% on science and maths, where they judge unaided; this is a comparison across domains, not a controlled test of grounding."
+  contribution: "mathematics domain; prompt-parity test that keeps verifier strategy a clean independent variable."
+  links:
+    - label: "PDF"
+      url: "https://openreview.net/pdf?id=ddBZYvcs5e"
+    - label: "OpenReview"
+      url: "https://openreview.net/forum?id=ddBZYvcs5e"
+    - label: "Workshop listing, #452"
+      url: "https://tai-eval.github.io/papers/"
+
+- id: verifier-catches-what
+  title: "Which Verifier Catches What? Mapping Error Severity to Verifier Strategy in Multi-Agent LLM Pipelines"
+  authors: "T. Parajuli*, J. Kozman*, A. Waddepalli* (*equal contribution)"
+  venue: "SISTER 2026, selected as a top AI/ML project"
+  venue_url: "https://sister.synthica.org/"
+  status: "Manuscript"
+  year: 2026
+  summary: "Controlled fault injection into a plan/solve/verify pipeline. Removing the verifier raises execution-stage error propagation on Claude to 27.3%; on Qwen, chain-of-thought and rubric verifiers repair 95 to 98% of the faults they catch, against 78.5% for direct prompting."
+  contribution: "First author (equal contribution). Design, experiments, analysis."
+  links:
+    - label: "Code and traces"
+      url: "https://github.com/parajulitilak/multiagent-error-propagation"
